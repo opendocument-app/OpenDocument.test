@@ -1,4 +1,4 @@
-path,type,encrypted,password,origin,original name
+path,type,encrypted,password,origin,original name,error
 docx/encrypted.docx,docx,yes,password,stefl.andreas@gmail.com,
 doc/encrypted.doc,doc,yes,password,stefl.andreas@gmail.com,
 ods/pages.ods,ods,yes,test,tomtasche@gmail.com,
@@ -80,3 +80,11 @@ pages/encrypted-unicode-password.pages,pages,yes,Tr0ub4dor&3 äöü,saved by Pag
 pages/encrypted-large-image.pages,pages,yes,password,saved by Pages 15.3.1 with a 2 MiB image,
 ppt/encrypted-pictures.ppt,ppt,yes,password,ppt/style-various-1.ppt encrypted by Apache POI 5.5.1,
 ppt/encrypted-blip-types.ppt,ppt,yes,password,"a slide with JPEG, PNG, DIB, EMF, WMF and PICT pictures, each with one and two UIDs, encrypted by Apache POI 5.5.1",
+doc/wvware-simple-bkd-len4.doc,doc,no,,https://github.com/opendocument-app/wvWare/issues/1,simple-bkd-len4.doc,
+doc/wvware-simple-bkd-len13.doc,doc,no,,https://github.com/opendocument-app/wvWare/issues/1,simple-bkd-len13.doc,
+doc/wvware-merge-chpx-oob.doc,doc,no,,https://github.com/opendocument-app/wvWare/issues/2,merge-chpx-oob.doc,
+doc/wvware-merge-chpx-write-207.doc,doc,no,,https://github.com/opendocument-app/wvWare/issues/2,merge-chpx-write-207.doc,doc: character runs must be ascending
+doc/wvware-pchtabs-inbounds.doc,doc,no,,https://github.com/opendocument-app/wvWare/issues/3,pchtabs-inbounds.doc,doc: missing table stream
+doc/wvware-patched-pchtabs.doc,doc,no,,https://github.com/opendocument-app/wvWare/issues/3,patched-pchtabs.doc,doc: missing table stream
+doc/wvware-cand2.doc,doc,no,,https://github.com/opendocument-app/wvWare/issues/4,cand2.doc,doc: invalid FIB signature
+doc/wvware-cand4.doc,doc,no,,https://github.com/opendocument-app/wvWare/issues/5,cand4.doc,
