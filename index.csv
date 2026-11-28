@@ -83,7 +83,7 @@ ppt/encrypted-blip-types.ppt,ppt,yes,password,"a slide with JPEG, PNG, DIB, EMF,
 doc/wvware-simple-bkd-len4.doc,doc,no,,https://github.com/opendocument-app/wvWare/issues/1,simple-bkd-len4.doc,
 doc/wvware-simple-bkd-len13.doc,doc,no,,https://github.com/opendocument-app/wvWare/issues/1,simple-bkd-len13.doc,
 doc/wvware-merge-chpx-oob.doc,doc,no,,https://github.com/opendocument-app/wvWare/issues/2,merge-chpx-oob.doc,
-doc/wvware-merge-chpx-write-207.doc,doc,no,,https://github.com/opendocument-app/wvWare/issues/2,merge-chpx-write-207.doc,doc: character runs must be ascending
+doc/wvware-merge-chpx-write-207.doc,doc,no,,https://github.com/opendocument-app/wvWare/issues/2,merge-chpx-write-207.doc,doc: formatting runs must be ascending
 doc/wvware-pchtabs-inbounds.doc,doc,no,,https://github.com/opendocument-app/wvWare/issues/3,pchtabs-inbounds.doc,doc: missing table stream
 doc/wvware-patched-pchtabs.doc,doc,no,,https://github.com/opendocument-app/wvWare/issues/3,patched-pchtabs.doc,doc: missing table stream
 doc/wvware-cand2.doc,doc,no,,https://github.com/opendocument-app/wvWare/issues/4,cand2.doc,doc: invalid FIB signature
